@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#13154f">
+  <meta name="description" content="Economize 20% na sua conta de luz todos os meses com energia por assinatura Setta, em casa ou no seu negócio.">
+  <title>Economia de 20% na conta de luz | Setta Energia</title>
+  <link rel="preload" href="assets/images/familia-setta.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=42">
+</head>
+<body>
+  <header class="site-header">
+    <div class="section-shell site-header__inner">
+      <a class="site-header__brand" href="index.html" aria-label="Setta Energia - início"><picture><source media="(max-width: 900px)" srcset="assets/images/setta-logo.svg"><img src="assets/images/setta-logo-current.svg" alt="Setta Energia"></picture></a>
+      <nav aria-label="Navegação principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="header-cta" href="https://www.portalsettaenergia.com.br" target="_blank" rel="noopener noreferrer">Já sou cliente</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="topo" aria-labelledby="hero-title">
+      <div class="hero__photo" aria-hidden="true"></div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <h1 id="hero-title">Pague <strong>20% menos</strong> na conta de luz. <span>Todo mês.</span></h1>
+          <p class="hero__subtitle">Assine a energia da Setta e receba desconto na sua conta, sem instalar nada, sem obras e sem burocracia.</p>
+          <div class="hero__mobile-photo" role="img" aria-label="Família reunida em casa em um momento de conforto"></div>
+          <ol class="hero__journey" aria-label="Como funciona a assinatura de energia">
+            <li><b>1</b> Envie seus dados</li>
+            <li><b>2</b> Receba a proposta</li>
+            <li><b>3</b> Economize na fatura</li>
+          </ol>
+          <div class="hero__assurances" aria-label="Vantagens da Setta">
+            <span><img src="assets/icons/percent.svg" alt="">Economia fixa</span>
+            <span><img src="assets/icons/mobile.svg" alt="">Adesão digital</span>
+            <span><img src="assets/icons/no-cost.svg" alt="">Sem investimento</span>
+            <span><img src="assets/icons/unlock.svg" alt="">Sem fidelidade</span>
+          </div>
+
+          <a class="hero__proof" href="https://www.google.com/search?client=opera-gx&amp;q=setta+energia&amp;sourceid=opera&amp;ie=UTF-8&amp;oe=UTF-8#" target="_blank" rel="noopener noreferrer" aria-label="Ver as 192 avaliações da Setta Energia no Google">
+            <span class="hero__rating"><strong>4,9</strong><span aria-label="cinco estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</span></span>
+            <p><strong>192 avaliações no Google</strong><span>Experiência comprovada por nossos clientes.</span></p>
+          </a>
+        </div>
+
+        <aside class="lead-card" id="simulacao" aria-labelledby="form-title">
+          <div class="lead-card__heading">
+            <div><span></span> Leva menos de 1 minuto</div>
+            <h2 id="form-title">Descubra quanto você pode economizar.</h2>
+            <span>Preencha os dados e receba uma proposta personalizada em até 24h.</span>
+          </div>
+
+          <form id="lead-form" novalidate>
+            <div class="field field--full">
+              <label for="name">Nome completo</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required>
+            </div>
+            <div class="field field--full">
+              <label for="whatsapp">WhatsApp</label>
+              <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(81) 99999-9999" maxlength="15" required>
+            </div>
+            <div class="field field--full">
+              <label for="bill-value">Valor da conta de luz</label>
+              <input id="bill-value" name="bill-value" type="text" inputmode="numeric" autocomplete="off" placeholder="R$ 0,00" required>
+            </div>
+            <div class="field field--full field--company" id="company-field" hidden>
+              <label for="cnpj">CNPJ da empresa</label>
+              <input id="cnpj" name="cnpj" type="text" inputmode="numeric" autocomplete="off" placeholder="00.000.000/0000-00" maxlength="18">
+            </div>
+
+            <button type="submit"><span>Quero economizar</span></button>
+            <p class="form-security"><img src="assets/icons/lock.svg" alt=""> Seus dados estão protegidos. Não enviamos spam.</p>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="how-section" id="como-funciona" aria-labelledby="how-title">
+      <div class="section-shell how-heading">
+        <p class="section-kicker">Como funciona</p>
+        <h2 id="how-title">Comece a economizar em três passos.</h2>
+        <p>Sem instalação, sem obra e sem trocar de distribuidora.</p>
+      </div>
+      <div class="section-shell how-grid">
+        <article><span class="how-icon"><img src="assets/icons/form.svg" alt=""></span><small>01</small><h3>Preencha seus dados</h3><p>Informe seu nome, WhatsApp e o valor da sua conta de luz.</p></article>
+        <article><span class="how-icon"><img src="assets/icons/proposal.svg" alt=""></span><small>02</small><h3>Receba sua proposta</h3><p>Nossa equipe calcula sua economia e explica todos os detalhes.</p></article>
+        <article><span class="how-icon"><img src="assets/icons/percent.svg" alt=""></span><small>03</small><h3>Economize todo mês</h3><p>Depois da adesão, os créditos serão aplicados após a portabilidade para a Setta.</p></article>
+      </div>
+      <div class="section-shell how-cta"><a href="#simulacao">Quero simular minha economia</a></div>
+    </section>
+
+    <section class="objections-section" aria-labelledby="objections-title">
+      <div class="section-shell objections-layout">
+        <div><p class="section-kicker">Sem complicação</p><h2 id="objections-title">Economizar não precisa virar um projeto.</h2><p>Você continua com a mesma distribuidora e a mesma rotina. A Setta cuida da energia por trás da sua economia.</p><a class="button button--orange" href="#simulacao">Quero receber minha proposta <img src="assets/icons/arrow.svg" alt=""></a></div>
+        <ul class="objection-list">
+          <li><img src="assets/icons/no-construction.svg" alt=""><div><strong>Sem obra, placas ou equipamento</strong><span>Não muda nada no seu imóvel.</span></div></li>
+          <li><img src="assets/icons/shield.svg" alt=""><div><strong>Você não troca de distribuidora</strong><span>Leitura, rede e suporte técnico continuam iguais.</span></div></li>
+          <li><img src="assets/icons/mobile.svg" alt=""><div><strong>Adesão digital e acompanhada</strong><span>Você entende cada etapa antes de começar.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="business-section" aria-labelledby="business-title">
+      <div class="section-shell business-card">
+        <div>
+          <p class="section-kicker">Para empresas</p>
+          <h2 id="business-title">Sua operação também pode pagar menos energia.</h2>
+          <p>Comércios, condomínios e empresas com maior consumo têm uma análise feita para a realidade do negócio.</p>
+          <ul class="business-types" aria-label="Negocios atendidos pela Setta">
+            <li><img src="assets/icons/store.svg" alt="">Comércios</li>
+            <li><img src="assets/icons/building.svg" alt="">Condomínios</li>
+            <li><img src="assets/icons/restaurant.svg" alt="">Restaurantes</li>
+            <li><img src="assets/icons/building.svg" alt="">Escritórios</li>
+          </ul>
+        </div>
+        <a class="button button--orange" href="#simulacao" data-company-proposal aria-controls="company-field" aria-expanded="false">Quero uma proposta para minha empresa <img src="assets/icons/arrow.svg" alt=""></a>
+      </div>
+    </section>
+
+    <section class="testimonials-section" aria-labelledby="testimonials-title">
+      <div class="section-shell testimonials-heading">
+        <div><p class="section-kicker">Quem já economiza</p><h2 id="testimonials-title">Resultados contados por nossos clientes.</h2><p>Histórias reais de quem transformou economia de energia em novos investimentos.</p></div>
+      </div>
+      <div class="section-shell testimonial-carousel" data-testimonial-carousel tabindex="0" aria-roledescription="carrossel" aria-label="Depoimentos de clientes Setta">
+        <div class="testimonial-stage" aria-label="Selecione um cliente">
+          <button class="testimonial-brand is-active" type="button" data-testimonial="0" aria-label="Ver depoimento da VerdFrut" aria-current="true"><img src="assets/images/testimonial-verdfrut.png" alt=""></button>
+          <button class="testimonial-brand is-next" type="button" data-testimonial="1" aria-label="Ver depoimento da Pizza Hut"><img src="assets/images/testimonial-pizzahut.png" alt=""></button>
+          <button class="testimonial-brand is-prev" type="button" data-testimonial="2" aria-label="Ver depoimento do Varanda do Parque"><img src="assets/images/testimonial-varanda.png" alt=""></button>
+        </div>
+
+        <div class="testimonial-copy" aria-live="polite">
+          <span class="testimonial-count"><b data-testimonial-current>01</b> / 03</span>
+          <div class="testimonial-copy__body" data-testimonial-copy>
+            <p class="testimonial-company">VerdFrut</p>
+            <blockquote>“A economia de energia fez com que tivéssemos mais recursos para investir em negócios internos da empresa, como a expansão de novas unidades.”</blockquote>
+            <p class="testimonial-author"><strong>Jefferson</strong><span>CEO, VerdFrut</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="referral-section" id="conteudo" aria-label="Indique e Ganhe e artigo em destaque">
+      <div class="section-shell conversion-grid">
+        <article class="referral-card">
+          <h2 id="referral-title" class="visually-hidden">Indique e Ganhe Setta</h2>
+          <img src="assets/images/indique-e-ganhe.jpg" width="700" height="400" decoding="async" alt="Indique e Ganhe: acumule créditos e tenha mais economia">
+          <a class="button button--orange" href="https://www.portalsettaenergia.com.br" target="_blank" rel="noopener noreferrer">Conhecer o Indique e Ganhe <img src="assets/icons/arrow.svg" alt=""></a>
+        </article>
+        <article class="spotlight-card" aria-labelledby="article-title">
+          <a class="spotlight-card__media" href="../SettaEnergiaWebsite-main/blog/blog-maratona.html" aria-label="Ler artigo sobre a Setta na Meia Maratona do Marco Zero"><img src="assets/images/evento-maratona.jpg" width="760" height="500" decoding="async" alt="Meia Maratona do Marco Zero"><span>Eventos</span></a>
+          <div class="spotlight-card__copy"><p class="section-kicker">Artigo em destaque</p><h2 id="article-title">Setta na Meia Maratona do Marco Zero 2026</h2><p>Energia também é movimento. Veja como a Setta participa de um dos principais eventos esportivos de Pernambuco.</p><a class="text-link" href="../SettaEnergiaWebsite-main/blog/blog-maratona.html">Ler artigo <img src="assets/icons/arrow-dark.svg" alt=""></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="section-shell faq-heading"><p class="section-kicker">Dúvidas frequentes</p><h2 id="faq-title">Você ainda tem dúvidas?<br>Temos as respostas.</h2></div>
+      <div class="section-shell faq-list">
+        <details><summary>Como funciona?</summary><p>Ao se tornar assinante Setta Energia, você recebe mensalmente créditos gerados em nossas usinas. Eles compensam sua fatura de energia, e você acompanha tudo pelo app ou portal do cliente, com economia e sem custos de obra.</p></details>
+        <details><summary>O que preciso para contratar?</summary><p>Para pessoa física, envie uma fatura de energia e o documento do titular. Para pessoa jurídica, também solicitamos Contrato Social e Cartão CNPJ. Após a validação, os termos seguem para assinatura digital por e-mail.</p></details>
+        <details><summary>Existe fidelidade?</summary><p>Não existe fidelidade. Você pode solicitar o cancelamento quando desejar, respeitando o aviso prévio de 90 dias necessário para os trâmites junto à distribuidora.</p></details>
+        <details><summary>Quando começa o desconto?</summary><p>Após a adesão, nossa equipe realiza os trâmites junto à distribuidora para ativar sua unidade. A mudança ocorre em até 30 dias.</p></details>
+        <details><summary>Como economizar energia sem instalar placas solares?</summary><p>Com energia por assinatura, você recebe créditos de energia gerados em usinas solares externas. Continua usando a mesma energia da distribuidora, mas paga menos, sem instalação, obra ou investimento inicial.</p></details>
+        <details><summary>Energia por assinatura vale a pena?</summary><p>Sim. É uma alternativa prática para reduzir a conta de luz sem comprar equipamentos nem realizar obras. Na Setta, a economia é de 20% na conta de energia; para empresas, ela pode ser ainda maior conforme o perfil de consumo.</p></details>
+        <details><summary>O que é energia por assinatura na prática?</summary><p>A energia é gerada em usinas solares, injetada na rede elétrica e compensada na unidade consumidora. Você segue com a mesma distribuidora e recebe o benefício na conta, sem alterações no imóvel.</p></details>
+        <details><summary>Preciso instalar alguma coisa na minha casa ou empresa?</summary><p>Não. Todo o processo acontece de forma remota, com energia gerada em usinas solares conectadas à rede. Não há obra, instalação ou manutenção no seu imóvel.</p></details>
+        <details><summary>Posso ficar sem energia ao contratar?</summary><p>Não. O fornecimento continua sendo realizado normalmente pela distribuidora. A assinatura só muda a forma de compensação e o valor pago pela energia.</p></details>
+        <details><summary>Como o desconto aparece na conta de luz?</summary><p>Após a ativação, você recebe um boleto mensal da Setta Energia já com o desconto aplicado. O acompanhamento fica disponível pelo WhatsApp, app e portal do cliente.</p></details>
+        <details><summary>Quem pode contratar energia por assinatura?</summary><p>Casas, apartamentos e pequenas e médias empresas dentro da área de cobertura da Setta, atualmente Pernambuco e Rio Grande do Norte. O consumo mínimo é de 200 kWh/mês para contas monofásicas e 300 kWh/mês para trifásicas.</p></details>
+        <details><summary>Funciona para apartamento?</summary><p>Sim. Como não há placas no imóvel, o modelo funciona para apartamentos, casas e empresas dentro da área de cobertura, desde que a unidade atenda ao consumo mínimo.</p></details>
+        <details><summary>Existe algum custo escondido ou taxa adicional?</summary><p>Não. Não há taxa de adesão, instalação, manutenção ou tarifas ocultas. Você paga pelo consumo com o desconto aplicado de forma transparente todos os meses.</p></details>
+        <details><summary>O que acontece depois que eu contrato?</summary><p>A Setta valida os dados, inicia os trâmites com a distribuidora e integra sua unidade ao sistema. Durante o processo, você pode acompanhar as etapas pelo WhatsApp, app e portal do cliente.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <div class="success-modal" id="success-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="success-title">
+    <div class="success-modal__backdrop" data-close-modal></div>
+    <section class="success-modal__panel">
+      <button class="success-modal__close" type="button" aria-label="Fechar confirmação" data-close-modal>&times;</button>
+      <span class="success-modal__icon" aria-hidden="true">&#10003;</span>
+      <p class="section-kicker">Solicitação recebida</p>
+      <h2 id="success-title">Pronto. Sua economia está em movimento.</h2>
+      <p>Recebemos seus dados e nosso time vai preparar uma proposta para você em até 24 horas.</p>
+      <div class="success-modal__next">
+        <strong>Próximo passo</strong>
+        <span>Fique de olho no seu WhatsApp.</span>
+      </div>
+      <a class="button button--orange" href="https://wa.me/558130195995" target="_blank" rel="noopener noreferrer">Falar com a Setta <span aria-hidden="true">&#8599;</span></a>
+      <button class="success-modal__secondary" type="button" data-close-modal>Voltar para a página</button>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/setta-logo-footer.svg" width="270" height="82" alt="Setta Energia">
+        <p>Energia que carrega o futuro.</p>
+        <span>Economia real, energia limpa e uma experiência simples.</span>
+      </div>
+
+      <nav class="footer-column" aria-label="Links institucionais">
+        <h2>Institucional</h2>
+        <a href="../SettaEnergiaWebsite-main/quemSomos.html">Quem somos</a>
+        <a href="../SettaEnergiaWebsite-main/usinas.html">Nossas usinas</a>
+        <a href="../SettaEnergiaWebsite-main/blog/index.html">Blog</a>
+      </nav>
+
+      <nav class="footer-column" aria-label="Atendimento Setta">
+        <h2>Atendimento</h2>
+        <a href="https://www.portalsettaenergia.com.br" target="_blank" rel="noopener noreferrer">Portal do cliente</a>
+        <a href="https://wa.me/558130195995" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+        <a href="mailto:contato@settaenergia.com.br">contato@settaenergia.com.br</a>
+        <span>(81) 3019-5995</span>
+      </nav>
+
+      <div class="footer-column footer-social">
+        <h2>Redes sociais</h2>
+        <div>
+          <a href="https://www.instagram.com/settaenergia/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Setta Energia"><img src="assets/icons/instagram.svg" alt=""></a>
+          <a href="https://br.linkedin.com/company/settaenergia" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn da Setta Energia"><img src="assets/icons/linkedin.svg" alt=""></a>
+          <a href="https://wa.me/558130195995" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Setta Energia"><img src="assets/icons/whatsapp.svg" alt=""></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom section-shell"><span>© 2026 Setta Energia</span><span>CNPJ 27.786.322/0001-64</span></div>
+  </footer>
+
+  <script src="js/form.js" defer></script>
+  <script src="js/testimonials.js?v=1" defer></script>
+</body>
+</html>
